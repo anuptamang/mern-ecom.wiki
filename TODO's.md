@@ -3,7 +3,7 @@
 - [x] Login validation
     - [x] username/password not found or match
 - [x] Forgot Password
-    - [ ] reset request email etc.
+    - [ ] reset password flow
 - [ ] Signup validation
     - [ ] password strength
     - [ ] user already exist
